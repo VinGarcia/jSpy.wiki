@@ -1,4 +1,4 @@
-Welcome do the jSpy wiki!
+# jSpy - a Javascript-like Speech Parser Framework with Pythonic features
 
 Currently this article describes what I want to be the final syntax and features available on the language.
 
